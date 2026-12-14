@@ -7,7 +7,7 @@
    ========================================================= */
 window.RACE = {
   title: "The Amazing Race: Riverbat Edition",
-  teamsTotal: 12,                 // teams in the room (used for the team picker + rival chimes)
+  teamsTotal: 24,                 // teams in the room (used for the team picker + rival chimes)
 
   // Level 2 — paste your Box shared link here (set to "Anyone with the link" or ACC-only)
   // Level 1 "generated" pictures (any 3 images of bats in front of a moon). If a link fails, drawn art is used instead.
@@ -35,10 +35,10 @@ window.RACE = {
 
   // The final reveal
   destination: {
-    name: "Rio Grande Campus",
-    address: "1212 Rio Grande St, Austin, TX 78701",
-    photos: ["img/rgc.jpg", "https://www.austincc.edu/wp-content/uploads/RS30078_20250826-RGC-Welcome-Riverbats-ca-191_1280x399px.jpg"],
-    instructions: "Raise your hand and call a judge over. Show them this screen and your Mission Log. They'll check you in and send you on your way."
+    name: "Hays Campus",
+   address: "1200 Kohlers Crossing, Kyle, TX 78640",
+   photos: ["img/hays.jpg", "https://sites.austincc.edu/wp-content/uploads/sites/81/2013/03/acc_hays-view-1-for-web.jpg"],
+   instructions: "Raise your hand and call a judge over. Show them this screen and your Mission Log. They'll check you in and send you on your way."
   },
 
   // ---- scrambled answers (do not edit by hand; use encode.html) ----
